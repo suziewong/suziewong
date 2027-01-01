@@ -8,7 +8,7 @@ I joined Alibaba and [Ant Group](https://www.antgroup.com/en) in 2014 and spent 
 
 ### 2024 – present · JD Retail
 
-In August 2024 I moved to **JD Retail (JD.com)** as Senior Director, working as an architect. I own group-wide availability engineering — change control, automated fault remediation, chaos engineering, elastic capacity and funds security — and lead the global high-availability architecture group, including the architecture and capacity design behind D11. On the agent side I’m building GOCAgent, SREAgent and AgenticOps, plus a digital-human squad — an agent team where each digital human owns one end-to-end delivery.
+In August 2024 I moved to **JD Retail (JD.com)** as Senior Director, working as an architect. I own group-wide availability engineering — change control, automated fault remediation, chaos engineering, elastic capacity and funds security — and lead the global high-availability architecture group, including the architecture and capacity design behind D11. On the agent side I’m building GOCAgent, SREAgent and AgenticOps, plus a self-evolving digital-human squad — an agent team where each digital human owns one end-to-end delivery and evolves from every run.
 
 Directions I care about now: inference-side engineering (KV cache, prefill/decode disaggregation, MaaS scheduling); Agent Infra (sandboxing, lifecycle, tool gateway).
 
