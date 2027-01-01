@@ -18,7 +18,7 @@ Directions I care about now: inference-side engineering (KV cache, prefill/decod
 
 For more information, please follow [@suziewong12](https://twitter.com/suziewong12) on Twitter,  [Medium Blog](https://medium.com/@monkeysuzie) (english blog) and  [InfoQ Blog](https://www.infoq.cn/profile/81FF55C3111444/publish)(chinese blog) 
 
-I also produce conference tracks — [**Self-Evolving Agent: from experience learning to controllable evolution**](https://aicon.infoq.cn/202612/beijing/track/1997) at AICon Beijing 2026, and **Business Observability** at [QCon Beijing 2024](https://qcon.infoq.cn/2024/beijing/speaker/8480).
+I also produce conference tracks — [**Self-Evolving Agent: from experience learning to controllable evolution**](https://aicon.infoq.cn/202612/beijing/track/1997) at AICon Beijing 2026, and [**Business Observability**](https://qcon.infoq.cn/2024/beijing/track/1622) at QCon Beijing 2024.
 
 here's my academic work
 * KDD [《A Meta Reinforcement Learning Approach for Predictive Autoscaling in the Cloud》](https://arxiv.org/abs/2205.15795)
