@@ -2,16 +2,7 @@ Hi. I’m suziewong(YangFei Zheng) 🤗 👱 🧑‍💻 👓 💻 👨‍👩�
 
 ### 2014 – 2024 · Ant Group
 
-I joined Alibaba and Ant Group in 2014. I led the intelligent capacity engineering team, performance engineering team, chaos engineering team and  data science team of the Ant Technology Risk Department until August 2024. I also served as the leader of the global stability team of Ant Group and the D11 team leader.  I am good at rich technical support for ultra-large-scale activities, cloud native, resource scheduling, cost optimization, elastic capacity, performance and full-link stress testing, high availability and other technical experience. 
-
-I worked at [Ant Group](https://www.antgroup.com/en) as a Staff Software Engineer. For more information, please follow [@suziewong12](https://twitter.com/suziewong12) on Twitter,  [Medium Blog](https://medium.com/@monkeysuzie) (english blog) and  [InfoQ Blog](https://www.infoq.cn/profile/81FF55C3111444/publish)(chinese blog) 
-
-here's my academic work
-* KDD [《A Meta Reinforcement Learning Approach for Predictive Autoscaling in the Cloud》](https://arxiv.org/abs/2205.15795)
-* ACM SoCC [《DeepScaling: Microservices AutoScaling for Stable CPU Utilization in Large Scale Cloud Systems》](https://dl.acm.org/doi/10.1145/3542929.3563469)
-
-and here is my wechat public accounts qrcode(You can subscribe it to get my latest information)
-![qrcode_for_gh_ac8504d816c6_258](https://user-images.githubusercontent.com/1535119/173273425-5573cce6-d18f-4510-997f-db12f429b6cf.jpg)
+I joined Alibaba and Ant Group in 2014 and worked at [Ant Group](https://www.antgroup.com/en) as a Staff Software Engineer. I led the intelligent capacity engineering team, performance engineering team, chaos engineering team and  data science team of the Ant Technology Risk Department until August 2024. I also served as the leader of the global stability team of Ant Group and the D11 team leader.  I am good at rich technical support for ultra-large-scale activities, cloud native, resource scheduling, cost optimization, elastic capacity, performance and full-link stress testing, high availability and other technical experience. 
 
 ---
 
@@ -20,6 +11,19 @@ and here is my wechat public accounts qrcode(You can subscribe it to get my late
 In August 2024 I moved to **JD Retail (JD.com)** as Senior Director. I own the architecture and capacity design behind the big promotional events, and lead the virtual high-availability architecture group — architecture governance, risk elimination and elastic capacity across trading, payments and supply chain.
 
 Directions I care about now: high-availability architecture (multi-active topologies, fault-domain partitioning, blast-radius control); elastic capacity and cost; inference-side engineering (KV cache, prefill/decode disaggregation, MaaS scheduling); Agent Infra (sandboxing, lifecycle, tool gateway).
+
+---
+
+### Writing & elsewhere
+
+For more information, please follow [@suziewong12](https://twitter.com/suziewong12) on Twitter,  [Medium Blog](https://medium.com/@monkeysuzie) (english blog) and  [InfoQ Blog](https://www.infoq.cn/profile/81FF55C3111444/publish)(chinese blog) 
+
+here's my academic work
+* KDD [《A Meta Reinforcement Learning Approach for Predictive Autoscaling in the Cloud》](https://arxiv.org/abs/2205.15795)
+* ACM SoCC [《DeepScaling: Microservices AutoScaling for Stable CPU Utilization in Large Scale Cloud Systems》](https://dl.acm.org/doi/10.1145/3542929.3563469)
+
+and here is my wechat public accounts qrcode(You can subscribe it to get my latest information)
+![qrcode_for_gh_ac8504d816c6_258](https://user-images.githubusercontent.com/1535119/173273425-5573cce6-d18f-4510-997f-db12f429b6cf.jpg)
 
 
 <!--
