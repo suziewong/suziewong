@@ -11,6 +11,22 @@ here's my academic work
 and here is my wechat public accounts qrcode(You can subscribe it to get my latest information)
 ![qrcode_for_gh_ac8504d816c6_258](https://user-images.githubusercontent.com/1535119/173273425-5573cce6-d18f-4510-997f-db12f429b6cf.jpg)
 
+---
+
+### Update — 2027
+
+In August 2024 I moved to **JD Retail (JD.com)** as Senior Director. I own the architecture and capacity design behind the big promotional events, and lead the virtual high-availability architecture group — architecture governance, risk elimination and elastic capacity across trading, payments and supply chain. Roughly 7:3 between architecture work and root-causing production issues at the architecture level.
+
+I design availability into the architecture, instead of paying for it out of incident response.
+
+A few things I have been building since:
+
+* **dsh-kit** (private) — the local inference toolchain, engineered into a single migratable folder with one console entry and CI on every commit. Turning "it ran once" into a reproducible inference experiment environment.
+* **KV cache experiments** — where prefix reuse pays off and where prefill must be recomputed; measured in real TTFT and throughput deltas, not theory.
+* **sre-skills** — an open-source skill library (Python) for automated diagnosis of MySQL slow queries, Kubernetes pod crashes and network timeouts, built for agent-driven troubleshooting.
+
+Directions I care about now: high-availability architecture (multi-active topologies, fault-domain partitioning, blast-radius control); elastic capacity and cost; inference-side engineering (KV cache, prefill/decode disaggregation, MaaS scheduling); Agent Infra (sandboxing, lifecycle, tool gateway).
+
 
 <!--
 
@@ -28,5 +44,3 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -- add my [LinkedIn](https://www.linkedin.cn/incareer/in/%E6%B4%8B%E9%A3%9E-%E9%83%91-99272275) ,
 -->
-
-
