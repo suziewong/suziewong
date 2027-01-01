@@ -22,6 +22,8 @@ For more information, please follow [@suziewong12](https://twitter.com/suziewong
 
 I also produce conference tracks — [**Self-Evolving Agent: from experience learning to controllable evolution**](https://aicon.infoq.cn/202612/beijing/track/1997) at AICon Beijing 2026, and [**Business Observability**](https://qcon.infoq.cn/2024/beijing/track/1622) at QCon Beijing 2024.
 
+On the industry side I wrote the change-management, incident-response and capacity sections of the *Financial Industry Distributed System Operations Technical Report*, published by the Beijing FinTech Industry Alliance in 2023.
+
 here's my academic work
 * KDD [《A Meta Reinforcement Learning Approach for Predictive Autoscaling in the Cloud》](https://arxiv.org/abs/2205.15795)
 * ACM SoCC [《DeepScaling: Microservices AutoScaling for Stable CPU Utilization in Large Scale Cloud Systems》](https://dl.acm.org/doi/10.1145/3542929.3563469)
