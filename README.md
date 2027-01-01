@@ -2,13 +2,13 @@ Hi. I’m suziewong(YangFei Zheng) 🤗 👱 🧑‍💻 👓 💻 👨‍👩�
 
 ### 2014 – 2024 · Ant Group
 
-I joined Alibaba and [Ant Group](https://www.antgroup.com/en) in 2014 and spent ten years there, most recently as a Staff Software Engineer. I led the intelligent capacity engineering team, performance engineering team, chaos engineering team and  data science team of the Ant Technology Risk Department until August 2024. I also served as the leader of the global stability team of Ant Group and the D11 team leader.  I am good at rich technical support for ultra-large-scale activities, cloud native, resource scheduling, cost optimization, elastic capacity, performance and full-link stress testing, high availability and other technical experience. 
+I joined Alibaba and [Ant Group](https://www.antgroup.com/en) in 2014 and spent ten years there, most recently as a Staff Software Engineer. I led four teams in the Ant Technology Risk Department — intelligent capacity, performance engineering, chaos engineering and data science — until August 2024. I also served as the leader of the global stability team of Ant Group and led D11 on the payments side. I worked hands-on across ultra-large-scale events, cloud native, resource scheduling, cost optimization, elastic capacity, end-to-end stress testing and high availability.
 
 ---
 
 ### 2024 – present · JD Retail
 
-In August 2024 I moved to **JD Retail (JD.com)** as Senior Director, working as an architect. I own group-wide availability engineering across trading, payments and supply chain — change control, automated fault remediation, chaos engineering, elastic capacity and funds security — and lead the global high-availability architecture group, including the architecture and capacity design behind D11. On the agent side I’m building GOCAgent, SREAgent and AgenticOps, plus a self-evolving digital-human squad — an agent team where each digital human owns one end-to-end delivery and evolves from every run.
+In August 2024 I moved to **JD Retail (JD.com)** as Senior Director, working as an architect. I own group-wide availability engineering across trading, payments and supply chain — change control, automated fault remediation, chaos engineering, elastic capacity and funds security — and lead the global high-availability architecture group, including the architecture and capacity design behind D11 on both the e-commerce and payment sides. On the agent side I’m building GOCAgent, SREAgent and AgenticOps, plus a self-evolving digital-human squad — an agent team where each digital human owns one end-to-end delivery and evolves from every run.
 
 Directions I care about now: inference-side engineering (KV cache, prefill/decode disaggregation, MaaS scheduling); Agent Infra (sandboxing, lifecycle, tool gateway).
 
