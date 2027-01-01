@@ -20,7 +20,7 @@ Directions I care about now: inference-side engineering (KV cache, prefill/decod
 
 For more information, please follow [@suziewong12](https://twitter.com/suziewong12) on Twitter,  [Medium Blog](https://medium.com/@monkeysuzie) (english blog) and  [InfoQ Blog](https://www.infoq.cn/profile/81FF55C3111444/publish)(chinese blog) 
 
-I've both produced and spoken at these conferences — produced [Self-Evolving Agent](https://aicon.infoq.cn/202612/beijing/track/1997) at AICon Beijing 2026, [Business Observability](https://qcon.infoq.cn/2024/beijing/track/1622) at QCon Beijing 2024 and a track at [CSDI 2024](https://www.bagevent.com/event/8814552/p/540084); spoke at [GOPS Shenzhen 2022](https://www.bagevent.com/event/gops2022) on cloud-native elastic capacity.
+I've both produced and spoken at these conferences — produced [Self-Evolving Agent](https://aicon.infoq.cn/202612/beijing/track/1997) at AICon Beijing 2026, [Business Observability](https://qcon.infoq.cn/2024/beijing/track/1622) at QCon Beijing 2024 and a track at [CSDI Shenzhen 2024](https://www.bagevent.com/event/8814552/p/540084); spoke at [GOPS Shenzhen 2022](https://www.bagevent.com/event/gops2022) on cloud-native elastic capacity.
 
 On the industry side I wrote the change-management, incident-response and capacity sections of the *Financial Industry Distributed System Operations Technical Report*, published by the Beijing FinTech Industry Alliance in 2023.
 
