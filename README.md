@@ -2,9 +2,9 @@ Hi. I’m suziewong(YangFei Zheng) 🤗 👱 🧑‍💻 👓 💻 👨‍👩�
 
 ### 2014 – 2024 · Ant Group
 
-I joined Alibaba and Ant Group in 2014. Currently, I lead the intelligent capacity engineering team, performance engineering team, chaos engineering team and  data science team of the Ant Technology Risk Department. I also serve as the leader of the global stability team of Ant Group and the D11 team leader.  I am good at rich technical support for ultra-large-scale activities, cloud native, resource scheduling, cost optimization, elastic capacity, performance and full-link stress testing, high availability and other technical experience. 
+I joined Alibaba and Ant Group in 2014. I led the intelligent capacity engineering team, performance engineering team, chaos engineering team and  data science team of the Ant Technology Risk Department until August 2024. I also served as the leader of the global stability team of Ant Group and the D11 team leader.  I am good at rich technical support for ultra-large-scale activities, cloud native, resource scheduling, cost optimization, elastic capacity, performance and full-link stress testing, high availability and other technical experience. 
 
-I work at [Ant Group](https://www.antgroup.com/en) as a Staff Software Engineer. For more information, please follow [@suziewong12](https://twitter.com/suziewong12) on Twitter,  [Medium Blog](https://medium.com/@monkeysuzie) (english blog) and  [InfoQ Blog](https://www.infoq.cn/profile/81FF55C3111444/publish)(chinese blog) 
+I worked at [Ant Group](https://www.antgroup.com/en) as a Staff Software Engineer. For more information, please follow [@suziewong12](https://twitter.com/suziewong12) on Twitter,  [Medium Blog](https://medium.com/@monkeysuzie) (english blog) and  [InfoQ Blog](https://www.infoq.cn/profile/81FF55C3111444/publish)(chinese blog) 
 
 here's my academic work
 * KDD [《A Meta Reinforcement Learning Approach for Predictive Autoscaling in the Cloud》](https://arxiv.org/abs/2205.15795)
